@@ -16,6 +16,10 @@ This project is an AI-powered Software Requirement Engineering application that 
 
 - Python
 - Streamlit
+- LLMs
+- Mistral
+- LLaMA 3
+- Gemma.
 - Generative AI
 - Git & GitHub
 
